@@ -644,7 +644,7 @@ export function Characters() {
                       <span className="block text-[10px] font-semibold text-zinc-400">{ab.short}</span>
                       <span className="block font-bold text-zinc-100">{ch[ab.key]}</span>
                       <span className="block text-[11px] font-semibold text-amber-400">
-                        {fmtMod(ch.modificadores[ab.key])}
+                        {fmtMod(ch.modificadores?.[ab.key] ?? Math.floor(((ch[ab.key] ?? 10) - 10) / 2))}
                       </span>
                     </div>
                   ))}
